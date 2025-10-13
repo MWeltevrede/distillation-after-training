@@ -20,7 +20,8 @@ Run distillation
 The following datasets are associated with Figure 1 and Table 1 of the paper:
 - reacher_base_c4 (Subgroup C4)
 - reacher_base_c2 (Subgroup C2)
-- reacher_base_c8 (Subgroup C8)
+- reacher_base_c8 (Subgroup C8) 
+
 and Figure 2 and Table 2:
 - reacher_base (Called 'Training Contexts')
 - reacher_base_da (Called 'Training Contexts + C4')
